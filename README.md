@@ -45,6 +45,7 @@
 - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
 - [Tenon](https://tenon.io/) - An API-based accessibility testing tool.
 - [Holm Digital Accessibility Engine](https://www.npmjs.com/package/@holmdigital/engine) - WCAG testing engine with compliance mapping for EN 301 549 and national accessibility laws.
+- [OmniLertLab Catalog Accessibility for WooCommerce](https://accessproof.omnilert.tech/) - Free open-source WordPress plugin and zero-login grader that audit WooCommerce catalog image alt text, checkout label basics and accessibility-statement presence, reporting detected/not-detected findings with coverage; optional paid weekly monitoring with dated evidence packs. Technical baseline evidence only, not legal advice.
 
 ## Designing for Accessibility
 
