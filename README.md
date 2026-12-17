@@ -45,6 +45,7 @@
 - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
 - [Tenon](https://tenon.io/) - An API-based accessibility testing tool.
 - [Holm Digital Accessibility Engine](https://www.npmjs.com/package/@holmdigital/engine) - WCAG testing engine with compliance mapping for EN 301 549 and national accessibility laws.
+- [Includewell for Google Docs](https://addons.greatwork.company/?ref=awelist-awesome-web-accessibility) - Includewell finds accessibility problems in Google Docs: headings, alt text, contrast, links, lists. One-click fixes and a copyable report.
 
 ## Designing for Accessibility
 
