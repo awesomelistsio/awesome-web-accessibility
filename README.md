@@ -43,6 +43,7 @@
 - [WAVE](https://wave.webaim.org/) - Web accessibility evaluation tool by WebAIM.
 - [Pa11y](https://pa11y.org/) - Automated accessibility testing tool.
 - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
+- [SpokesX Video Caption & WebVTT/SRT Pacing Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Free browser-local caption readability checker that audits characters per line (CPL), characters per second (CPS), and cue dwell duration and exports WebVTT (.vtt) and SubRip (.srt) subtitle tracks with no login or upload.
 - [Tenon](https://tenon.io/) - An API-based accessibility testing tool.
 - [Holm Digital Accessibility Engine](https://www.npmjs.com/package/@holmdigital/engine) - WCAG testing engine with compliance mapping for EN 301 549 and national accessibility laws.
 
