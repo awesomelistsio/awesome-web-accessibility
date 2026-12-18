@@ -62,6 +62,7 @@
 
 ## Articles & Tutorials
 
+- [Accessibility Evidence Checklist](https://accessibility-evidence.netlify.app/) - Free checklist for recording accessibility checks, findings, fixes and retests for online stores.
 - [Accessibility for Beginners](https://www.freecodecamp.org/news/accessibility-for-beginners/) - A beginner's guide to web accessibility.
 - [How to Meet WCAG](https://www.w3.org/WAI/WCAG21/quickref/) - Quick reference guide on how to meet WCAG.
 - [Accessible SVGs](https://css-tricks.com/accessible-svgs/) - Best practices for creating accessible SVGs.
