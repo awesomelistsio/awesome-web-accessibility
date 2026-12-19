@@ -66,6 +66,7 @@
 - [How to Meet WCAG](https://www.w3.org/WAI/WCAG21/quickref/) - Quick reference guide on how to meet WCAG.
 - [Accessible SVGs](https://css-tricks.com/accessible-svgs/) - Best practices for creating accessible SVGs.
 - [Writing Accessible HTML](https://web.dev/accessible/) - How to write HTML that adheres to accessibility standards.
+- [Add WebVTT captions to self-hosted HTML video](https://kit.chcbz.net/caption-preflight/webvtt-for-html-video.html) - Tutorial for attaching a captions track and checking the served WebVTT response, with a downloadable sample.
 
 ## Books
 
