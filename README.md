@@ -45,6 +45,7 @@
 - [Qilivo Image Alt Text Checker](https://qilivo.com/en/accessibility/alt-audit/) - Lists images in pasted HTML and flags missing or empty alt attributes for review.
 - [Tenon](https://tenon.io/) - An API-based accessibility testing tool.
 - [Holm Digital Accessibility Engine](https://www.npmjs.com/package/@holmdigital/engine) - WCAG testing engine with compliance mapping for EN 301 549 and national accessibility laws.
+- [Qiayan WCAG Color Contrast Checker](https://tools.qiayanai.com/tools/contrast-checker/) - Browser-based checker that reports WCAG AA and AAA pass or fail for normal and large text.
 
 ## Designing for Accessibility
 
